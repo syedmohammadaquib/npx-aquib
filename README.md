@@ -53,7 +53,7 @@ aquib-cli --version # Show version number
 
 ## Links
 
-- 🌐 **Portfolio:** [syedmohammadaquib.com](https://syedmohammadaquib.com)
+- 🌐 **Portfolio:** [syedmohammadaquib.netlify.app](https://syedmohammadaquib.netlify.app/)
 - 💼 **LinkedIn:** [@syedmohammadaquib](https://www.linkedin.com/in/syedmohammadaquib/)
 - 🐙 **GitHub:** [@syedmohammadaquib](https://github.com/syedmohammadaquib)
 - 📧 **Email:** syedmohammadaquib12@gmail.com
