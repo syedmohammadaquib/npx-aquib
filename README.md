@@ -1,52 +1,88 @@
-# npx-aquib
+# Aquib CLI
 
-Publish-ready repo for `aquib-cli`.
+Official command-line interface for Syed Mohammad Aquib's portfolio and tools.
 
-## Run locally
+## Quick Start
 
-```bash
-npm install
-npm run start
-```
-
-## Test via npx (local)
-
-```bash
-npx .
-```
-
-## Publish to npm as aquib-cli
-
-1. Login to npm:
-
-```bash
-npm login
-```
-
-2. Check name availability:
-
-```bash
-npm view aquib-cli version
-```
-
-If it returns 404, the name is currently not published and you can publish it.
-
-3. Publish:
-
-```bash
-npm publish --access public
-```
-
-4. Verify:
+Run the CLI with a single command:
 
 ```bash
 npx aquib-cli@latest
 ```
 
-## Create GitHub repo named npx-aquib
+Or use the alias:
 
-1. Create a new GitHub repo named `npx-aquib`.
-2. Push this folder to it.
+```bash
+npx aquib
+```
+
+## Features
+
+- ⚡ Lightning-fast execution
+- 🎨 Beautiful terminal output
+- 🔗 Quick access to portfolio links
+- 📋 Helpful commands and information
+
+## Installation
+
+### Global Install
+
+```bash
+npm install -g aquib-cli
+```
+
+Then run:
+
+```bash
+aquib-cli
+```
+
+### One-time Run (Recommended)
+
+```bash
+npx aquib-cli@latest
+```
+
+## Commands
+
+```bash
+aquib-cli          # Display welcome message and links
+aquib-cli --help   # Show help information
+aquib-cli --version # Show version number
+```
+
+## Links
+
+- 🌐 **Portfolio:** [syedmohammadaquib.com](https://syedmohammadaquib.com)
+- 💼 **LinkedIn:** [@syedmohammadaquib](https://www.linkedin.com/in/syedmohammadaquib/)
+- 🐙 **GitHub:** [@syedmohammadaquib](https://github.com/syedmohammadaquib)
+- 📧 **Email:** syedmohammadaquib12@gmail.com
+
+## Development
+
+### Clone & Install
+
+```bash
+git clone https://github.com/syedmohammadaquib/npx-aquib.git
+cd npx-aquib
+npm install
+```
+
+### Run Locally
+
+```bash
+npm run start
+```
+
+### Test Package
+
+```bash
+npm run check
+```
+
+## License
+
+MIT © Syed Mohammad Aquib
 
 Example commands:
 
