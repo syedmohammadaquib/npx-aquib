@@ -1,6 +1,6 @@
 # Aquib CLI
 
-Official command-line interface for Syed Mohammad Aquib's portfolio and tools.
+Official command-line interface for SYED MOHAMMAD AQUIB's portfolio and tools.
 
 ## Quick Start
 
@@ -82,7 +82,7 @@ npm run check
 
 ## License
 
-MIT © Syed Mohammad Aquib
+MIT © SYED MOHAMMAD AQUIB
 
 Example commands:
 
