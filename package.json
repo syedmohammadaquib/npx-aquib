@@ -1,0 +1,36 @@
+{
+  "name": "aquib-cli",
+  "version": "1.0.0",
+  "description": "Official CLI for Aquib",
+  "type": "module",
+  "bin": {
+    "aquib-cli": "bin/index.js",
+    "aquib": "bin/index.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/index.js",
+    "check": "node bin/index.js --version",
+    "prepublishOnly": "npm pack --dry-run"
+  },
+  "keywords": [
+    "aquib",
+    "cli",
+    "portfolio",
+    "developer"
+  ],
+  "author": "SYED MOHAMMAD AQUIB",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/syedmohammadaquib/npx-aquib.git"
+  },
+  "bugs": {
+    "url": "https://github.com/syedmohammadaquib/npx-aquib/issues"
+  },
+  "homepage": "https://github.com/syedmohammadaquib/npx-aquib#readme"
+}
