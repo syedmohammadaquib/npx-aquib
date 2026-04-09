@@ -32,5 +32,8 @@
   "bugs": {
     "url": "https://github.com/syedmohammadaquib/npx-aquib/issues"
   },
-  "homepage": "https://github.com/syedmohammadaquib/npx-aquib#readme"
+  "homepage": "https://github.com/syedmohammadaquib/npx-aquib#readme",
+  "dependencies": {
+    "@ai-sdk/google": "^3.0.60"
+  }
 }
